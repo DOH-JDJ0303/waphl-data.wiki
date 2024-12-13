@@ -6,6 +6,7 @@
 ## Workflows
 ### WAPHL-Prod2Res
 [`DOH-JDJ0303/waphl-data/waphl-prod2res`](https://github.com/DOH-JDJ0303/waphl-data/tree/main/waphl-prod2res) contains scripts for transferring files from the WAPHL 'production' S3 bucket to the WAPHL 'results' S3 bucket.
+![](https://github.com/DOH-JDJ0303/waphl-data/blob/main/docs/flowcharts/waphl-prod2res.drawio.png)
 
 ### WAPHL-Terra2Res
 [`DOH-JDJ0303/waphl-data/waphl-terra2res`](https://github.com/DOH-JDJ0303/waphl-data/tree/main/waphl-terra2res) contains scripts for transferring files from the Terra.bio to the WAPHL 'results' S3 bucket.
